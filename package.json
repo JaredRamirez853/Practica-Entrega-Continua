@@ -1,0 +1,12 @@
+{
+  "name": "practica-entrega-continua",
+  "version": "1.0.0",
+  "description": "Aplicación Hola Mundo para práctica de Entrega Continua",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
